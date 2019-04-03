@@ -13,6 +13,7 @@ ens      |machine|sources|status|spec|spec4D|ff    |ff_4D
 a15m310L |summit |O+A    |done  |coll|      |      |
 a15m310L |summit |faces  |done  |coll|
 a15m310L |summit |corners|run   |    |
+a15m310L |summit |indiv  |
 a12m310  |lassen |O+A    |run   |    |
 a09m310  |summit |O+A    |done  |coll|
 a09m220  |summit |O+A    |wait  |coll|      |wait  |
