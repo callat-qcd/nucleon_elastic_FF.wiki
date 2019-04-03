@@ -1,1 +1,1 @@
-Welcome to the three_points wiki!
+This repo tracks the management scripts and first two projects for our proton elastic structure project.
