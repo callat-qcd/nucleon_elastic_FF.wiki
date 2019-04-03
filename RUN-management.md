@@ -2,8 +2,9 @@
 
 # Run status
 Possible status
-* done: data is all collected and online 
-* coll: collecting
+* done:   data is all collected and online 
+* run:    jobs are currently running
+* coll:   collecting
 * tslice: data is being time-sliced and averaged
 
 ## currently running
