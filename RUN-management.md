@@ -13,7 +13,7 @@ ens        |machine|sources|status|spec|spec4D|ff    |ff_4D
 a12m310    |lassen |O+A    |done  |    |
 a12m310L   |lassen |O+A    |run   |    |
 a12m310XL  |summit |O+A    |run   |    |
-a15m135XL_a|summit |O+A    |run   |    |      |      |
+a15m135XL_e|summit |O+A    |run   |    |      |      |
 
 ## planned runs
 ens      |machine|sources|status|spec|spec4D|ff    |ff_4D
