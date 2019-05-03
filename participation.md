@@ -1,0 +1,35 @@
+direct = help with this specific project
+indirect = help important for the project but not necessarily specific to it
+
+# direct help
+
+member | tasks
+-------|---------------
+David  |wrote main code
+Arjun  |wrote main code
+ChrisK |wrote data management code
+Jason  |analysis
+Henry  |helping run jobs, writing scripts
+Kate   |QUDA
+
+
+# indirect help
+
+member  | tasks
+--------|--------
+Pavlos  |computing time
+Evan    |METAQ
+Thorsten|MDWF code in Chroma
+Balint  |MDWF code in Chroma
+
+# helpless?
+member  | tasks
+--------|-------
+Enrico
+Ken
+Nolan
+Amy     
+Nicolas
+ChrisM
+ChrisB
+Kostas
