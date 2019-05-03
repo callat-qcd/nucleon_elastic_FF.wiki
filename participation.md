@@ -7,8 +7,8 @@ member | tasks
 -------|---------------
 David  |wrote main code
 Arjun  |wrote main code
-ChrisK |wrote data management code
 Jason  |analysis
+ChrisK |wrote data management code
 Henry  |helping run jobs, writing scripts
 Ben    |helping run jobs
 Kate   |QUDA
