@@ -11,7 +11,7 @@ ChrisK |wrote data management code
 Jason  |analysis
 Henry  |helping run jobs, writing scripts
 Kate   |QUDA
-
+Andre  |management scripts, job running, code developement
 
 # indirect help
 
