@@ -12,6 +12,7 @@ Jason  |analysis
 ChrisK |wrote data management code
 Henry  |helping run jobs, writing scripts
 Ben    |helping run jobs
+Enrico |helping run jobs
 Kate   |QUDA
 Andre  |management scripts, job running, code developement
 
@@ -27,7 +28,6 @@ Balint  |MDWF code in Chroma
 # helpless?
 member  | tasks
 --------|-------
-Enrico
 Ken
 Nolan
 Amy     
