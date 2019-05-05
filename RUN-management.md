@@ -18,10 +18,13 @@ a15m135XL_e|summit |16-23  |run   |    |      |      |
 ## planned runs
 ens        |machine|sources|status|spec|spec4D|ff    |ff_4D
 -----------|-------|-------|------|----|------|------|------
+a15m135XL_e|lassen |0-15
 a09m220    |summit |0-8
 a12m180L   |summit?|0-8
 a12m130    |       |0-32?
-a15m135XL_e|lassen |0-15
+a12m220    |
+a12m220L   |
+a15m220XL  |
 
 ## finished running
 ens      |machine|sources|status|spec|ff    |spec4D|ff_4D |saved|copy?|
