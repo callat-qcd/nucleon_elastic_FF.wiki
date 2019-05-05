@@ -10,18 +10,18 @@ Possible status
 ## currently running
 ens        |machine|sources|status|spec|ff    |spec4D|ff_4D |saved|copy?|
 -----------|-------|-------|------|----|------|------|------|-----|-----|
-a12m310    |lassen |O+A    |done  |    | 
-a12m310L   |lassen |O+A    |run   |    |
-a12m310XL  |summit |O+A    |run   |    |
-a15m135XL_e|summit |O+A    |run   |    |      |      |
+a12m310    |lassen |0-7    |done  |    | 
+a12m310L   |lassen |0-7    |run   |    |
+a12m310XL  |summit |0-7    |run   |    |
+a15m135XL_e|summit |16-23  |run   |    |      |      |
 
 ## planned runs
-ens      |machine|sources|status|spec|spec4D|ff    |ff_4D
----------|-------|-------|------|----|------|------|------
-a12m310L |lassen |O+A
-a12m310XL|summit |O+A
-a15m135XL|summit |?
-a12m130  |summit |?
+ens        |machine|sources|status|spec|spec4D|ff    |ff_4D
+-----------|-------|-------|------|----|------|------|------
+a09m220    |summit |0-8
+a12m180L   |summit?|0-8
+a12m130    |       |0-32?
+a15m135XL_e|lassen |0-15
 
 ## finished running
 ens      |machine|sources|status|spec|ff    |spec4D|ff_4D |saved|copy?|
