@@ -14,14 +14,14 @@ a12m310    |lassen |0-7    |done  |    |
 a12m310L   |lassen |0-7    |run   |    |
 a12m310XL  |summit |0-7    |run   |    |
 a15m135XL_e|summit |16-23  |run   |    |      |      |
+a15m135XL_c|lassen |0-7    |run
 
 ## planned runs
 ens        |machine|sources|status|spec|spec4D|ff    |ff_4D
 -----------|-------|-------|------|----|------|------|------
-a15m135XL_e|lassen |0-15
-a09m220    |summit |0-8
-a12m180L   |summit?|0-8
-a12m130    |       |0-32?
+a09m220    |summit |0-7
+a12m180L   |summit?|0-7
+a12m130    |       |0-31?
 a12m220    |
 a12m220L   |
 a15m220XL  |
