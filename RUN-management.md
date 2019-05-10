@@ -1,5 +1,3 @@
-
-
 # Run status
 Possible status
 * done:   data is all collected and online 
@@ -10,17 +8,29 @@ Possible status
 ## currently running
 ens        |machine|sources|status|spec|ff  |spec4D|ff_4D |saved|copy?|
 -----------|-------|-------|------|----|----|------|------|-----|-----|
+a15m135XL_d|summit |16-23  |run   |    |    |      |      |
+a09m220    |summit |0-7
+a15m135XL_c|lassen |0-7    |run
+a12m310XL  |summit |0-7    |run   |    |
+
+## data collecting
+ens        |machine|sources|status|spec|ff  |spec4D|ff_4D |saved|copy?|
+-----------|-------|-------|------|----|----|------|------|-----|-----|
+a15m135XL_e|summit |16-23  |run   |done|done|tslice|tslice|
 a12m310    |lassen |0-7    |done  |    | 
 a12m310L   |lassen |0-7    |run   |    |
-a12m310XL  |summit |0-7    |run   |    |
-a15m135XL_d|summit |16-23  |run   |    |    |      |      |
-a15m135XL_e|summit |16-23  |run   |done|done|tslice|tslice|
-a15m135XL_c|lassen |0-7    |run
 
-## planned runs
+## needs tuning (run HISQ_HISQ then MDWF)
+ens        |long name
+-----------|----------------------------|
+a12m180L   |                            |
+a15m260    |
+a12m260    |
+a09m220    |
+
+## on deck
 ens        |machine|sources|status|spec|spec4D|ff    |ff_4D
 -----------|-------|-------|------|----|------|------|------
-a09m220    |summit |0-7
 a12m180L   |summit?|0-7
 a12m130    |       |0-31?
 a12m220    |
