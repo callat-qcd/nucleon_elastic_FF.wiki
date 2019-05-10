@@ -8,12 +8,13 @@ Possible status
 * tslice: data is being time-sliced and averaged
 
 ## currently running
-ens        |machine|sources|status|spec|ff    |spec4D|ff_4D |saved|copy?|
------------|-------|-------|------|----|------|------|------|-----|-----|
+ens        |machine|sources|status|spec|ff  |spec4D|ff_4D |saved|copy?|
+-----------|-------|-------|------|----|----|------|------|-----|-----|
 a12m310    |lassen |0-7    |done  |    | 
 a12m310L   |lassen |0-7    |run   |    |
 a12m310XL  |summit |0-7    |run   |    |
-a15m135XL_e|summit |16-23  |run   |    |      |      |
+a15m135XL_d|summit |16-23  |run   |    |    |      |      |
+a15m135XL_e|summit |16-23  |run   |done|done|tslice|tslice|
 a15m135XL_c|lassen |0-7    |run
 
 ## planned runs
@@ -27,9 +28,9 @@ a12m220L   |
 a15m220XL  |
 
 ## finished running
-ens      |machine|sources|status|spec|ff    |spec4D|ff_4D |saved|copy?|
----------|-------|-------|------|----|------|------|------|-----|-----|
-a15m310L |summit |O+A    |done  |done|done  |      |
-a15m310L |summit |indiv  |done
-a15m310L |summit |corners|done  |    |
-a09m310  |summit |O+A    |done  |
+ens      |machine|sources|status|spec|ff  |spec4D|ff_4D |saved|copy?|
+---------|-------|-------|------|----|----|------|------|-----|-----|
+a15m310L |summit |O+A    |done  |done|done|      |
+a15m310L |summit |indiv  |done  |done|done|
+a15m310L |summit |corners|done  |done|done|
+a09m310  |summit |O+A    |done  |done|done|
