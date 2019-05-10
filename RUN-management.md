@@ -1,3 +1,10 @@
+See data management for all ensembles in 
+* [currently running](#currently-running)
+* [data collecting](#data-collecting)
+* [needs tuning](#needs-tuning)
+* [on deck](#on-deck)
+* [finished](#finished)
+
 # Run status
 Possible status
 * done:   data is all collected and online 
@@ -20,7 +27,7 @@ a15m135XL_e|summit |16-23  |run   |done|done|tslice|tslice|
 a12m310    |lassen |0-7    |done  |    | 
 a12m310L   |lassen |0-7    |run   |    |
 
-## needs tuning (run HISQ_HISQ then MDWF)
+## needs tuning
 ens        |long name
 -----------|----------------------------|
 a12m180L   |                            |
@@ -37,7 +44,7 @@ a12m220    |
 a12m220L   |
 a15m220XL  |
 
-## finished running
+## finished
 ens      |machine|sources|status|spec|ff  |spec4D|ff_4D |saved|copy?|
 ---------|-------|-------|------|----|----|------|------|-----|-----|
 a15m310L |summit |O+A    |done  |done|done|      |
