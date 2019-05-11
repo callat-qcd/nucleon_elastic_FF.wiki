@@ -38,11 +38,17 @@ a09m220    |
 ## on deck
 ens        |machine|sources|status|spec|spec4D|ff    |ff_4D
 -----------|-------|-------|------|----|------|------|------
-a12m180L   |summit?|0-7
 a12m130    |       |0-31?
-a12m220    |
 a12m220L   |
+a15m220    |
 a15m220XL  |
+a15m310    |
+a09m350    |
+a12m350    |
+a15m350    |
+a09m400    |
+a12m400    |
+a15m400    |
 
 ## finished
 ens      |machine|sources|status|spec|ff  |spec4D|ff_4D |saved|copy?|
