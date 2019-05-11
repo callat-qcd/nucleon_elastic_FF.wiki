@@ -12,6 +12,8 @@ Possible status
 * coll:   collecting
 * tslice: data is being time-sliced and averaged
 
+More info on all [ensembles](Ensembles)
+
 ## currently running
 ens        |machine|sources|status|spec|ff  |spec4D|ff_4D |saved|copy?|
 -----------|-------|-------|------|----|----|------|------|-----|-----|
