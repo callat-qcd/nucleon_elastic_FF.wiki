@@ -7,9 +7,10 @@ See data management for all ensembles in
 
 # Run status
 Possible status
-* done:   data is all collected and online 
-* run:    jobs are currently running
-* coll:   collecting
+* web   : data is online
+* done  : data is all collected and saved 
+* run   : jobs are currently running
+* coll  : collecting
 * tslice: data is being time-sliced and averaged
 
 More info on all [ensembles](Ensembles)
@@ -18,8 +19,8 @@ More info on all [ensembles](Ensembles)
 ens        |machine|sources|status|spec|ff  |spec4D|ff_4D |saved|copy?|
 -----------|-------|-------|------|----|----|------|------|-----|-----|
 a15m135XL_d|summit |16-23  |run   |    |    |      |      |
-a09m220    |summit |0-7
-a15m135XL_c|lassen |0-7    |run
+a09m220    |summit |0-7    |run   |
+a15m135XL_c|lassen |0-7    |run   |
 a12m310XL  |summit |0-7    |run   |    |
 
 ## data collecting
@@ -53,9 +54,9 @@ a12m400    |
 a15m400    |
 
 ## finished
-ens      |machine|sources|status|spec|ff  |spec4D|ff_4D |saved|copy?|
+ens      |machine|sources|status|spec|ff    |spec4D|ff_4D |saved|copy?|
 ---------|-------|-------|------|----|----|------|------|-----|-----|
-a15m310L |summit |O+A    |done  |done|done|      |
-a15m310L |summit |indiv  |done  |done|done|
-a15m310L |summit |corners|done  |done|done|
-a09m310  |summit |O+A    |done  |done|done|
+a15m310L |summit |O+A    |done  |web |web |      |
+a15m310L |summit |indiv  |done  |web |web |
+a15m310L |summit |corners|done  |web |web |
+a09m310  |summit |O+A    |done  |web |web |coll  |done  |OLCF |
