@@ -23,7 +23,7 @@ a15m135XL_d|summit |16-23  |run   |    |    |      |      |
 a09m220    |summit |0-7    |run   |
 a15m135XL_c|lassen |0-7    |run   |
 a12m220    |lassen |0-7    |run   |
-a12m310XL  |summit |0-7    |run   |done|
+a12m310XL  |summit |0-7    |run   |done|run |tslice|
 
 ## data collecting
 ens        |machine|sources|status|spec|ff  |spec4D|ff_4D |located|copy?|
@@ -32,7 +32,7 @@ a15m135XL_e|summit |16-23  |done  |done|done|saved |tslice|Summit |
 a12m310    |lassen |0-7    |done  |    | 
 a12m310L   |lassen |0-7    |done  |    |
 a15m310L   |summit |O+A    |done  |web |web |      |
-a15m310L   |summit |indiv  |done  |web |web |
+a15m310L   |summit |indiv  |done  |web |web |NA    |tslice|Summit
 a15m310L   |summit |corners|done  |web |web |
 a09m310    |summit |O+A    |done  |web |web |coll  |done  |Summit |
 
