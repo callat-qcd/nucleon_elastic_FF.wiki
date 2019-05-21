@@ -1,4 +1,9 @@
 Collecting the data is a multi-step process.
+* [mres](#mres)
+* [spec](#spec)
+* [spec_4D](#spec_4D)
+* [formfac](#formfac)
+* [formfac_4D](#formfac_4D)
 
 
 ### mres
