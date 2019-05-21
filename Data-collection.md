@@ -4,8 +4,22 @@ Collecting the data is a multi-step process.
 ### mres
 
 ### spec
+Lassen example:
+```
+cd /usr/workspace/coldqcd/c51/x_files/project_2/production/a12m310_a
+python ../nucleon_elastic_FF/scripts/get_spec.py 300 5560 5
+python ../nucleon_elastic_FF/scripts/avg_spec.py 300 5560 5
+```
 
 ### spec_4D
+Lassen example:
+```
+cd /p/gpfs1/walkloud/c51/x_files/project_2/production/a12m310_a
+for no in $(seq 300 5 5560); do nucelff spec_4D/$no -s -t 0.5; done
+for no in $(seq 300 5 5560); do nucelff spec_4D_tslice/$no --average-spec; done
+```
+NOTE - we will be adding command line options to nucelff so that this can be driven by python such that a src list can be provided, so that the averaging will only happen over specified srcs, and also make a unique name for the average file.
+
 
 ### formfac
 
