@@ -2,6 +2,12 @@ Collecting the data is a multi-step process.
 
 
 ### mres
+Lassen example:
+```
+cd /usr/workspace/coldqcd/c51/x_files/project_2/production/a12m310_a
+python ../nucleon_elastic_FF/scripts/get_res_phi.py 300 5560 5
+python ../nucleon_elastic_FF/scripts/avg_mres.py 300 5560 5
+```
 
 ### spec
 Lassen example:
@@ -17,11 +23,19 @@ Lassen example:
 cd /p/gpfs1/walkloud/c51/x_files/project_2/production/a12m310_a
 for no in $(seq 300 5 5560); do nucelff spec_4D/$no -s -t 0.5; done
 for no in $(seq 300 5 5560); do nucelff spec_4D_tslice/$no --average-spec; done
+cd /usr/workspace/coldqcd/c51/x_files/project_2/production/a12m310_a
+python ../nucleon_elastic_FF/scripts/concatenate_spec_4D_tslice.py 300 5560 5
 ```
 NOTE - we will be adding command line options to nucelff so that this can be driven by python such that a src list can be provided, so that the averaging will only happen over specified srcs, and also make a unique name for the average file.
 
 
 ### formfac
+Lassen example
+```
+cd /usr/workspace/coldqcd/c51/x_files/project_2/production/a12m310_a
+python ../nucleon_elastic_FF/scripts/get_formfac.py 300 5560 5
+python ../nucleon_elastic_FF/scripts/avg_formfac.py 300 5560 5
+```
 
 ### formfac_4D
 
