@@ -29,7 +29,7 @@ a12m310XL  |summit |0-7    |run   |done|coll|tslice|tslice|
 ens        |machine|sources|status|spec|ff  |spec4D|ff_4D |located|copy?|
 -----------|-------|-------|------|----|----|------|------|-------|-----|
 a15m135XL_e|summit |16-23  |done  |done|done|saved |tslice|Summit |
-a12m310    |lassen |0-7    |done  |    | 
+a12m310    |lassen |0-7    |done  |    |    |avg   |avg
 a12m310L   |lassen |0-7    |done  |    |
 a15m310L   |summit |O+A    |done  |web |web |saved |
 a15m310L   |summit |indiv  |done  |web |web |NA    |tslice|Summit
