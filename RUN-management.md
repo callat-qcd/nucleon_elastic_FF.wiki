@@ -20,7 +20,7 @@ More info on all [ensembles](Ensembles)
 ens        |machine|sources|status|spec |ff   |spec4D|ff_4D |saved|copy?|
 -----------|-------|-------|------|-----|-----|------|------|-----|-----|
 a15m135XL_d|summit |16-23  |run   |     |     |      |      |
-a09m220    |summit |0-7    |run   |
+a09m220    |summit |0-7    |run   |     |     |slice |
 a15m135XL_c|lassen |0-7    |run   |
 a12m220    |lassen |0-7    |run   |
 a12m310XL  |summit |0-7    |run   |saved|saved|concat|saved |
