@@ -20,6 +20,7 @@ More info on all [ensembles](Ensembles)
 ens        |machine|sources|status|spec |ff   |spec4D|ff_4D |saved|copy?|
 -----------|-------|-------|------|-----|-----|------|------|-----|-----|
 a15m135XL_d|summit |16-23  |run   |saved|saved|saved |avg   |olcf |
+a15m135XL_e|summit |16-23  |done  |done|done|saved |tslice|Summit |
 a09m220    |summit |0-7    |run   |     |     |slice |
 a15m135XL_c|lassen |0-7    |run   |
 a12m220    |lassen |0-7    |run   |
@@ -28,7 +29,6 @@ a12m310XL  |summit |0-7    |run   |saved|saved|concat|saved |
 ## data collecting
 ens        |machine|sources|status|spec|ff  |spec4D|ff_4D |located|copy?|
 -----------|-------|-------|------|----|----|------|------|-------|-----|
-a15m135XL_e|summit |16-23  |done  |done|done|saved |tslice|Summit |
 a12m310    |lassen |0-7    |done  |    |    |avg   |avg   |lassen |c51  |
 a12m310L   |lassen |0-7    |done  |coll|coll|tslice|tslice|lassen |
 a15m310L   |summit |O+A    |done  |web |web |saved |
