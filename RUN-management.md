@@ -26,7 +26,7 @@ a15m135XL_d|summit |16-23  |run   |saved|saved|saved |saved |olcf |
 a15m135XL_e|summit |16-23  |done  |done |done |saved |tslice|olcf |
 a09m220    |summit |0-7    |run   |done |     |saved |
 a12m220    |lassen |0-7    |run   |
-a12m310XL  |summit |0-7    |run   |saved|saved|concat|saved |
+a12m310XL  |summit |0-7    |run   |saved|saved|concat|tslice|
 
 ## data collecting
 ens        |machine|sources|status|spec|ff  |spec4D|ff_4D |located|copy?|
