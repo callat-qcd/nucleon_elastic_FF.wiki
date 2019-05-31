@@ -30,7 +30,6 @@ a12m310XL  |summit |0-7    |run   |saved|saved|concat|tslice|
 ## data collecting
 ens        |machine|sources|status|spec|ff  |spec4D|ff_4D |located|copy?|
 -----------|-------|-------|------|----|----|------|------|-------|-----|
-a12m310    |lassen |0-7    |done  |    |    |avg   |avg   |lassen |c51  |
 a12m310L   |lassen |0-7    |done  |coll|coll|tslice|tslice|lassen |
 a15m310L   |summit |O+A    |done  |web |web |saved |
 a15m310L   |summit |indiv  |done  |web |web |NA    |tslice|Summit
@@ -61,10 +60,11 @@ a12m400    |
 a15m400    |
 
 ## finished
-ens        |machine|sources|status|spec |ff   |spec4D|ff_4D |saved|copy?|
------------|-------|-------|------|-----|-----|------|------|-----|-----|
-a15m135XL_d|summit |16-23  |run   |saved|saved|saved |saved |olcf |
+ens        |machine|sources|status|spec |ff   |spec4D|ff_4D |saved |copy1|copy2
+-----------|-------|-------|------|-----|-----|------|------|------|-----|-----
+a15m135XL_d|summit |16-23  |run   |saved|saved|saved |saved |olcf  |
 a15m310L   |summit |O+A    |done  |web  |web  |      |
 a15m310L   |summit |indiv  |done  |web  |web  |
 a15m310L   |summit |corners|done  |web  |web  |
-a09m310    |summit |O+A    |done  |web  |web  |coll  |done  |OLCF |
+a09m310    |summit |O+A    |done  |web  |web  |coll  |done  |OLCF  |
+a12m310    |lassen |0-7    |saved |saved|saved|saved |saved |lassen|c51  |
