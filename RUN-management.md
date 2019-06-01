@@ -25,6 +25,7 @@ a15m135XL_c|summit |16-23  |run   |     |     |      |      |     |
 a15m135XL_e|summit |16-23  |done  |done |done |saved |tslice|olcf |
 a09m220    |summit |0-7    |run   |done |coll |saved |tslice|
 a12m220    |lassen |0-7    |run   |
+a12m220S   |summit |0-7    |run   |
 a12m310XL  |summit |0-7    |run   |saved|saved|concat|tslice|
 
 ## data collecting
