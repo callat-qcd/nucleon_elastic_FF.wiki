@@ -19,7 +19,7 @@ More info on all [ensembles](Ensembles)
 ## currently running
 ens        |machine|sources|status|spec |ff   |spec4D|ff_4D |saved|copy?|
 -----------|-------|-------|------|-----|-----|------|------|-----|-----|
-a15m135XL_b|lassen |0-7    |run   |     |     |      |      |     |
+a15m135XL_b|lassen |0-7    |run   |saved|saved|      |saved |     |
 a15m135XL_c|lassen |0-7    |run   |     |     |      |      |     |
 a15m135XL_b|summit |16-23  |run   |coll |coll |      |tslice|     |
 a15m135XL_c|summit |16-23  |run   |     |     |      |      |     |
