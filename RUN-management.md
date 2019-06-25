@@ -23,7 +23,7 @@ a15m135XL_b|lassen |0-7    |run   |     |     |      |      |     |
 a15m135XL_c|lassen |0-7    |run   |     |     |      |      |     |
 a15m135XL_b|summit |16-23  |run   |saved|saved|      |saved |     |
 a15m135XL_c|summit |16-23  |run   |     |     |      |      |     |
-a15m135XL_e|summit |16-23  |done  |saved|saved|saved |saved |olcf |
+a15m135XL_e|summit |0-7    |run   |     |     |      |      |     |
 a09m220    |summit |0-7    |run   |done |coll |saved |tslice|
 a12m220    |lassen |0-7    |run   |
 a12m220S   |summit |0-7    |run   |     |     |saved |tslice|     |
@@ -64,7 +64,8 @@ a15m400    |
 ## finished
 ens        |machine|sources|status|spec |ff   |spec4D|ff_4D |saved |copy1|copy2
 -----------|-------|-------|------|-----|-----|------|------|------|-----|-----
-a15m135XL_d|summit |16-23  |run   |saved|saved|saved |saved |olcf  |
+a15m135XL_d|summit |16-23  |done  |saved|saved|saved |saved |olcf  |
+a15m135XL_e|summit |16-23  |done  |saved|saved|saved |saved |olcf |
 a15m310L   |summit |O+A    |done  |web  |web  |      |
 a15m310L   |summit |indiv  |done  |web  |web  |
 a15m310L   |summit |corners|done  |web  |web  |
