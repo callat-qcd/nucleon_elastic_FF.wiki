@@ -23,7 +23,7 @@ a15m135XL_b|lassen |0-7    |run   |     |     |      |      |     |
 a15m135XL_c|lassen |0-7    |run   |     |     |      |      |     |
 a15m135XL_b|summit |16-23  |run   |saved|saved|      |saved |     |
 a15m135XL_c|summit |16-23  |run   |     |     |      |      |     |
-a15m135XL_e|summit |16-23  |done  |done |done |saved |tslice|olcf |
+a15m135XL_e|summit |16-23  |done  |saved|saved|saved |saved |olcf |
 a09m220    |summit |0-7    |run   |done |coll |saved |tslice|
 a12m220    |lassen |0-7    |run   |
 a12m220S   |summit |0-7    |run   |     |     |saved |tslice|     |
