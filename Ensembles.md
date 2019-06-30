@@ -1,1 +1,0 @@
-See our other [wiki](https://c51.lbl.gov/wiki/mdwf_hisq/gAQsq#hisq-ensembles) for a list of HISQ ensembles being used for this project.
