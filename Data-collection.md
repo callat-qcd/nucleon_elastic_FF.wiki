@@ -11,7 +11,7 @@ Lassen example:
 ```
 cd /usr/workspace/coldqcd/c51/x_files/project_2/production/a12m310_a
 python ../nucleon_elastic_FF/scripts/get_res_phi.py 300 5560 5
-python ../nucleon_elastic_FF/scripts/avg_mres.py 300 5560 5
+python ../nucleon_elastic_FF/scripts/avg_mres.py --cfgs 300 5560 5
 ```
 Individual data files from each config get placed here by the `get` script
 ```/p/gpfs1/walkloud/c51/x_files/project_2/production/a12m310_a/data/a12m310_a_cfg.h5```
