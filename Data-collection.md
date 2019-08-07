@@ -34,7 +34,7 @@ The `avg` script then places the src averaged and concatenated file here
 ### spec_4D
 spec_4D happens in two steps, `tslice` and then `avg`.  Here is a Lassen example:
 ```
-cd /p/gpfs1/walkloud/c51/x_files/project_2/production/a12m310_a
+cd /usr/workspace/coldqcd/c51/x_files/project_2/production/a12m310_a
 python ../nucleon_elastic_FF/scripts/tslice_4D.py spec --cfgs 300 5295 5 -t 0.5
 ```
 This will take a few hours to a day.  After the slicing is done, then, we average over sources:
@@ -60,18 +60,17 @@ The `avg` script then places the src averaged and concatenated file here
 ```/p/gpfs1/walkloud/c51/x_files/project_2/production/a12m310_a/data/avg/a12m310_a_avg.h5```
 
 ### formfac_4D
-
-step 1: for each src/tsep, tslice data to range [t0,t0+tsep_1]
+This happens in three steps as well, `tslice` and then `avg` and then concatenate.  The `tslice` step usually takes so long, I split it into various sets via screen.
 ```
-cd /gpfs/alpine/proj-shared/lgt100/c51/x_files/project_2/production/a15m310L_a
-for no in $(seq 300 5 5295); do nucelff formfac_4D/$no -s; done
+cd /usr/workspace/coldqcd/c51/x_files/project_2/production/a12m310_a
+screen -S a12m310_a_ff_1000
+python ../nucleon_elastic_FF/scripts/tslice_4D.py formfac --cfgs 1000 1995 5
 ```
-step 2: for each cfg, avg all srcs of tslice correlators
+repeat for 2000, 3000, 4000, 5000 and 300.  These will take about a day each.  After they are finished, in the same screen, I then do
 ```
-cd /ccs/proj/lgt100/c51/x_files/project_2/production/a15m310L_a
-python ../nucleon_elastic_FF/scripts/avg_formfac_4D_tslice.py 300 5295 5
+python ../nucleon_elastic_FF/scripts/avg_4D.py formfac --cfgs 1000 1995 5
 ```
-step 3: concatenate all cfgs together for single file
+This will take a little less time.  Finally, concatenate all the 4D files together.
 ```
 python ../nucleon_elastic_FF/scripts/concatenate_formfac_4D_tslice.py 300 5295 5
 ```
