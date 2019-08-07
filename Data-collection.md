@@ -32,15 +32,19 @@ The `avg` script then places the src averaged and concatenated file here
 ```/p/gpfs1/walkloud/c51/x_files/project_2/production/a12m310_a/data/avg/a12m310_a_avg.h5```
 
 ### spec_4D
-Lassen example:
+spec_4D happens in two steps, `tslice` and then `avg`.  Here is a Lassen example:
 ```
 cd /p/gpfs1/walkloud/c51/x_files/project_2/production/a12m310_a
-for no in $(seq 300 5 5560); do nucelff spec_4D/$no -s -t 0.5; done
-for no in $(seq 300 5 5560); do nucelff spec_4D_tslice/$no --average-spec; done
-cd /usr/workspace/coldqcd/c51/x_files/project_2/production/a12m310_a
+python ../nucleon_elastic_FF/scripts/tslice_4D.py spec --cfgs 300 5295 5 -t 0.5
+```
+This will take a few hours to a day.  After the slicing is done, then, we average over sources:
+```
+python ../nucleon_elastic_FF/scripts/avg_4D.py spec --cfgs 300 5295 5
+```
+and finally, concatenate them all together to the final 4D file.
+```
 python ../nucleon_elastic_FF/scripts/concatenate_spec_4D_tslice.py 300 5560 5
 ```
-NOTE - we will be adding command line options to nucelff so that this can be driven by python such that a src list can be provided, so that the averaging will only happen over specified srcs, and also make a unique name for the average file.
 
 
 ### formfac
