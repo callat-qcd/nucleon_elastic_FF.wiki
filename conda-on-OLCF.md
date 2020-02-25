@@ -1,0 +1,31 @@
+#RHEA
+
+To get started - load existing anaconda and then create a full `anaconda` env in this path
+
+```
+module load python/3.7.0-anaconda3-2018.12
+conda create --prefix /ccs/proj/lgt100/c51/software/conda_rhea_py3.7 python=3.7 anaconda
+```
+
+Then, modify the `.bash_profile` to pick up this anaconda on Rhea and/or Summit
+```
+if [[ $HOSTNAME == *"rhea"* ]]; then
+    echo "HOSTNAME_RHEA = $HOSTNAME"
+    module load emacs/25.1
+    source /sw/rhea/python/3.7/anaconda3/2018.12/etc/profile.d/conda.sh
+    conda activate conda_rhea_py3.7
+    export PYTHONUSERBASE=/ccs/proj/lgt100/c51/software/conda_rhea_py3.7
+    export PYTHONPATH="$PYTHONUSERBASE/lib/python3.7/site-packages:$PYTHONPATH"
+    export PATH="$PYTHONUSERBASE/bin:$PATH"
+elif [[ $HOSTNAME == *"login"* ]]; then
+    echo "HOSTNAME = $HOSTNAME"
+    source /sw/summit/python/3.7/anaconda3/5.3.0/etc/profile.d/conda.sh
+    conda activate conda_py3.7
+    export PYTHONUSERBASE=/ccs/proj/lgt100/c51/software/conda_py3.7
+    export PYTHONPATH="$PYTHONUSERBASE/lib/python3.7/site-packages:$PYTHONPATH"
+    export PATH="$PYTHONUSERBASE/bin:$PATH"
+fi
+```
+
+
+
