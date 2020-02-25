@@ -42,4 +42,8 @@ make sure `db-config.yaml` is OK then
 ```
 pip install -e .
 ```
+we get an error so we need to install `psycopg2`
+```
+conda install psycopg2
+```
 
