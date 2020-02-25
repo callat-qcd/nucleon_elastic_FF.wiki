@@ -32,5 +32,14 @@ Now, install `nucleon_elastic_FF`
 cd /ccs/proj/lgt100/c51/x_files/project_2/production/nucleon_elastic_FF
 pip install --user -e .
 ```
-
+Now
+```
+cd ../espressodb
+pip install -e .
+cd ../lattedb
+```
+make sure `db-config.yaml` is OK then
+```
+pip install -e .
+```
 
