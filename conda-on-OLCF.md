@@ -27,5 +27,10 @@ elif [[ $HOSTNAME == *"login"* ]]; then
 fi
 ```
 
+Now, install `nucleon_elastic_FF`
+```
+cd /ccs/proj/lgt100/c51/x_files/project_2/production/nucleon_elastic_FF
+pip install --user -e .
+```
 
 
