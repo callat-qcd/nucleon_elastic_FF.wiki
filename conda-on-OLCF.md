@@ -46,4 +46,12 @@ we get an error so we need to install `psycopg2`
 ```
 conda install psycopg2
 ```
-
+Install `tzlocal`
+```
+conda install tzlocal
+```
+We also need to install the hpss module Evan wrote to put files to tape
+```
+cd /ccs/proj/lgt100/c51/software/src/hpss
+pip install -e .
+```
