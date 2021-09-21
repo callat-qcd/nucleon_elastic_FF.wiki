@@ -57,7 +57,7 @@ python ../nucleon_elastic_FF/scripts/METAQ_prop.py 750 3744 30
 If you try to make a prop task where a source is missing, the prop task generator will submit the source generation script.  If the setup is working properly, the source task will make the prop task.
 
 ### valence quark mass
-After running on 100 configs of each stream with a single source per config, we will collect the pion correlation functions and measure the mass, then re-adjust the valence quark mass to match the HISQ-HISQ taste-5 pion mass.
+After running on 100 configs of each stream with a single source per config, we will collect the pion correlation functions and measure the mass, then re-adjust the valence quark mass to match the HISQ-HISQ taste-5 pion mass.  As we progress, we adjust the valence light and strange quark mass in the area51 file, `MV_L` and `MV_S`.
 
 ### job submission
 Before submitting any jobs, make sure both your `~/.bashrc` and `~/.bash_profile` have 
