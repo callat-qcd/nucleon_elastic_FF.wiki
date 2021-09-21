@@ -2,6 +2,13 @@ Steps to generate tasks and run jobs on Lassen.
 
 We will use the `a06m220L` ensemble as an example to describe the steps.
 
+Before making any files, or running any jobs make sure both your `~/.bashrc` and `.bash_profile` have 
+```
+umask u=rwx,g=rwx,o=
+```
+at the top (`o=rx` is also OK).
+
+
 1. [area51 file:](#area51-file) Make sure the `nucleon_elastic_FF/scripts/area51_files/a06m220L.py` file is up to date.
 
 2. [mq_valence](#valence-quark-mass) Tune the valence quark mass starting with 1 src / cfg on 20% of the configs.  After making tasks, one needs to [submit jobs](#job-submission).
