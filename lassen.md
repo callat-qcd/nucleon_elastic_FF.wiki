@@ -11,7 +11,7 @@ at the top (`o=rx` is also OK).
 
 1. [area51 file:](#area51-file) Make sure the `nucleon_elastic_FF/scripts/area51_files/a06m220L.py` file is up to date.
 
-2. [mq_valence](#valence-quark-mass) Tune the valence quark mass starting with 1 src / cfg on 20% of the configs.  After making tasks, one needs to [submit jobs](#job-submission).
+2. [mq_valence](#valence-quark-mass) Tune the valence quark mass starting with 1 src / cfg on 20% of the configs.  After making tasks, one needs to [submit jobs](#job-submission) as well as the [emergency shutdown](#shutdown) you can do if someone else's jobs are failing uncontrollably (this happens on the machines sometimes).
 
 3. [spectrum](#spectrum) Run 8 srcs / cfg 
 
@@ -75,7 +75,8 @@ bsub x/lassen_8n.R.sh
 Notice, in this script is a set of folder relative to the metaq working dir where the job will look for work, specified by `METAQ_TASK_FOLDERS`.  We should have a few users submit batches of 10 - 40 jobs each and monitor them.  If things work well (no complaints from LC) we can submit jobs with the `lassen_8n.py` script, which you can run in a screen session.  If you use this script, that will auto-submit production jobs, makes sure to add your username:email to the `email` dictionary at the top of the file.
 
 
-
+### Shutdown
+If you notice someones jobs are "chewing" through tasks without actually successfully launching the jobs, and it is not you (so you can not `bkill <jobid>` the offending job, you can always move all of the remaining tasks from the `todo` and `priority` folder to the `hold` folder.  This will prevent scripts from making new tasks (since they exist in `hold`) and the running job will notice there are no more tasks to do, so it will exit.
 
 
 
