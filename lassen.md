@@ -64,7 +64,19 @@ Before submitting any jobs, make sure both your `~/.bashrc` and `~/.bash_profile
 ```
 umask u=rwx,g=rwx,o=
 ```
-at the top of the file.  For the `a06m220L` ensemble, the jobs use 8 Lassen nodes each.  Therefore, we must submit Lassen jobs in units of 8 nodes.  The simplest thing to do is submit 8-node jobs (for now).  Job submission happens from
+at the top of the file.  A simple utility to view available nodes, and how many jobs you are running is 
+```
+lsfjobs -u $USER
+```
+To view all jobs by us (and LSD), you can run 
+```
+lsfjobs | grep latticgc
+```
+
+
+
+
+For the `a06m220L` ensemble, the jobs use 8 Lassen nodes each.  Therefore, we must submit Lassen jobs in units of 8 nodes.  The simplest thing to do is submit 8-node jobs (for now).  Job submission happens from
 ```
 cd /usr/workspace/coldqcd/c51/x_files/project_2/metaq
 ```
