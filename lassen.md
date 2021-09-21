@@ -43,12 +43,14 @@ When the configs exist, make sources
 python ../nucleon_elastic_FF/scripts/METAQ_src.py 750 3744 30
 ```
 This starts on `cfg=750` and goes to `cfg=3744` with every 30th trajectory: 750, 780, 810, ...
-
-
-
+Given sources, we then make propagators
+```
+python ../nucleon_elastic_FF/scripts/METAQ_prop.py 750 3744 30
+```
+If you try to make a prop task where a source is missing, the prop task generator will submit the source generation script.  If the setup is working properly, the source task will make the prop task.
 
 ### valence quark mass
-
+After running on 100 configs of each stream with a single source per config, we will collect the pion correlation functions and measure the mass, then re-adjust the valence quark mass to match the HISQ-HISQ taste-5 pion mass.
 
 ### job submission
 
