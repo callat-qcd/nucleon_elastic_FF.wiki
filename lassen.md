@@ -60,5 +60,23 @@ If you try to make a prop task where a source is missing, the prop task generato
 After running on 100 configs of each stream with a single source per config, we will collect the pion correlation functions and measure the mass, then re-adjust the valence quark mass to match the HISQ-HISQ taste-5 pion mass.
 
 ### job submission
+Before submitting any jobs, make sure both your `~/.bashrc` and `~/.bash_profile` have 
+```
+umask u=rwx,g=rwx,o=
+```
+at the top of the file.  For the `a06m220L` ensemble, the jobs use 8 Lassen nodes each.  Therefore, we must submit Lassen jobs in units of 8 nodes.  The simplest thing to do is submit 8-node jobs (for now).  Job submission happens from
+```
+cd /usr/workspace/coldqcd/c51/x_files/project_2/metaq
+```
+To submit an 8-node job, one simply executes
+```
+bsub x/lassen_8n.R.sh
+```
+Notice, in this script is a set of folder relative to the metaq working dir where the job will look for work, specified by `METAQ_TASK_FOLDERS`.  We should have a few users submit batches of 10 - 40 jobs each and monitor them.  If things work well (no complaints from LC) we can submit jobs with the `lassen_8n.py` script, which you can run in a screen session.  If you use this script, that will auto-submit production jobs, makes sure to add your username:email to the `email` dictionary at the top of the file.
+
+
+
+
+
 
 ### spectrum
