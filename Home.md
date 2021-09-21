@@ -1,5 +1,7 @@
 This repo tracks the management scripts and first two projects for our proton elastic structure project.
 
+[Lassen](wiki/lassen) describes creating tasks and running jobs on Lassen.
+
 [[Run management]] describes currently running ensembles and ones we have planned next.
 
 The first two projects will be
