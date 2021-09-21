@@ -28,7 +28,22 @@ sources
 props
 spectrum
 ```
-Each task has its own script to generate the xml and METAQ input file.  If things work smoothly, after the submission of the source generator, the tasks should self-submit - but - the user has to pay attention to see what goes wrong, if anything.
+Each task has its own script to generate the xml and METAQ input file.  If things work smoothly, after the submission of the source generator, the tasks should self-submit - but - the user has to pay attention to see what goes wrong, if anything.  When tuning, we start on 20% of the configs, maximally spaced.  The `a06m220L` ensemble was generated saving every 6th MDTU, so when tuning, we want to skip by 30 trajectories.
+
+To make tasks, go to the production directory - for `a06m220L` on lassen, there are 2 streams - picking stream a, 
+```
+cd /usr/workspace/coldqcd/c51/x_files/project_2/production/a06m220L_a
+```
+Make sure the flowed configs exist:
+```
+python ../nucleon_elastic_FF/scripts/METAQ_gflow.py 750 3744 6
+```
+When the configs exist, make sources
+```
+python ../nucleon_elastic_FF/scripts/METAQ_src.py 750 3744 30
+```
+This starts on `cfg=750` and goes to `cfg=3744` with every 30th trajectory: 750, 780, 810, ...
+
 
 
 
