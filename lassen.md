@@ -88,7 +88,7 @@ Notice, in this script is a set of folder relative to the metaq working dir wher
 
 
 ### Shutdown
-If you notice someones jobs are "chewing" through tasks without actually successfully launching the jobs, and it is not you (so you can not `bkill <jobid>` the offending job, you can always move all of the remaining tasks from the `todo` and `priority` folder to the `hold` folder.  This will prevent scripts from making new tasks (since they exist in `hold`) and the running job will notice there are no more tasks to do, so it will exit.
+If you notice someones jobs are "chewing" through tasks without actually successfully launching the jobs, and it is not you (so you can not `bkill <jobid>` the offending job) you can always move all of the remaining tasks from the `todo` and `priority` folder to the `hold` folder.  This will prevent scripts from making new tasks (since they exist in `hold`) and the running job will notice there are no more tasks to do, so it will exit.
 
 
 
